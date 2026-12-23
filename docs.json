@@ -1,0 +1,14 @@
+[
+  {
+    "id": "expenses",
+    "text": "Travel expenses above 5000 rupees require manager approval."
+  },
+  {
+    "id": "leave",
+    "text": "Annual leave requests are submitted to the team manager."
+  },
+  {
+    "id": "training",
+    "text": "Training budgets are reviewed quarterly."
+  }
+]

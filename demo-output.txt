@@ -1,0 +1,3 @@
+$ python rag.py
+Extracted evidence:
+[leave] Annual leave requests are submitted to the team manager.
